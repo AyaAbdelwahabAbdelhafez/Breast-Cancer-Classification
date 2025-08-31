@@ -1,61 +1,58 @@
-# 💳 Credit Card Fraud Detection
+# 🩺 Breast Cancer Classification  
 
-## 📌 Introduction
-This project focuses on detecting fraudulent transactions using **Machine Learning** techniques.  
-The dataset is highly imbalanced, as the number of fraudulent transactions is much smaller compared to normal ones.  
-The goal is to build a classification model that can accurately identify fraudulent transactions while minimizing false positives.
-
----
-
-## 📂 Dataset
-- **Source**: [Kaggle - Credit Card Fraud Detection](https://www.kaggle.com/mlg-ulb/creditcardfraud)  
-- Contains **284,807 transactions** made by European cardholders in September 2013.  
-- Features:
-  - 30 features (V1–V28 are PCA transformed, `Time`, `Amount`)  
-  - Target:
-    - `0`: Legitimate transaction  
-    - `1`: Fraudulent transaction  
+## 📌 Overview  
+This project focuses on classifying breast cancer tumors as **Malignant (cancerous)** or **Benign (non-cancerous)** using Machine Learning / Deep Learning models.  
+The dataset used is the **Breast Cancer Wisconsin dataset** available in `sklearn.datasets`.  
 
 ---
 
-## 🛠️ Technologies Used
-- Python 3.12  
-- TensorFlow / Keras  
-- NumPy, Pandas  
-- Scikit-learn  
-- Matplotlib & Seaborn  
+## ⚙️ Project Workflow  
+1. **Data Preprocessing**  
+   - Loading dataset  
+   - Handling missing values (if any)  
+   - Standardizing features using `StandardScaler`  
+
+2. **Model Building**  
+   - Neural Network using TensorFlow / Keras  
+   - Layers: Dense layers with ReLU & Sigmoid activations  
+
+3. **Training**  
+   - Optimizer: Adam  
+   - Loss Function: Binary Crossentropy  
+   - Metrics: Accuracy  
+
+4. **Evaluation**  
+   - Confusion Matrix  
+   - Accuracy, Precision, Recall, F1-score  
 
 ---
 
-## ⚙️ Model Architecture
-The model is a **Neural Network** built with Keras:  
-- Dense layers with ReLU activation  
-- Dropout for regularization  
-- Sigmoid activation in the output layer  
+## 📊 Results  
 
-### Training:
-- Optimizer: Adam  
-- Loss: Binary Crossentropy  
-- Epochs: 100  
-- Validation Split: 10%  
+### Confusion Matrix
+- **True Negative (TN):** 41  
+- **False Positive (FP):** 1  
+- **False Negative (FN):** 4  
+- **True Positive (TP):** 68  
 
----
-
-## 📊 Results
-### Training & Validation
-- **Validation Accuracy:** 100%  
-- **Validation Loss:** ~0.022  
-
-### Test Set Evaluation
-- **Test Accuracy:** 95.6%  
-- **Test Loss:** 0.129  
-
-✅ The model generalizes well with strong performance on unseen data.  
+### Metrics
+- **Accuracy:** ~95.6%  
+- **Precision:** ~98.5%  
+- **Recall (Sensitivity):** ~94.4%  
+- **F1-score:** ~96.4%  
 
 ---
 
+## 🚀 How to Run  
 
-## 🚀 How to Run
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/AyaAbdelwahabAbdelhafez/Credit_Card_Fraud_Detection.git
+```bash
+# Clone the repository
+git clone https://github.com/AyaAbdelwahabAbdelhafez
+/breast-cancer-classification.git
+cd breast-cancer-classification
+
+# Install dependencies
+pip install -r requirements.txt
+
+# Run the notebook
+jupyter notebook Breast_Cancer_Classification.ipynb
